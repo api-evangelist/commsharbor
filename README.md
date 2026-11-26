@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Transactional email and permission-based marketing infrastructure with tenant isolation, deliverability tracking, CRM, and multi-tenant governance. Self-describes as an agent-first HTTP API with a hosted MCP server.
+CommsHarbor provides a flat‑rate custom‑domain business email service with package‑based pricing, offering shared mailboxes, 50 GB storage per package, standard IMAP/SMTP, webmail, calendar, tasks, and file storage. It includes AI‑agent‑friendly email security checks, domain management, audit logs, and multi‑tenant isolation, all accessible via an agent‑first HTTP API and hosted MCP server.
 
 **Areas:** Email · Transactional Email · Email Marketing · Communications · Messaging · Deliverability · CRM · Multi-tenant SaaS · Agent-Native · MCP · Web3 payments · x402
 
@@ -72,7 +72,7 @@ Transactional email and permission-based marketing infrastructure with tenant is
 
 Everything profiled for CommsHarbor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/commsharbor/](https://apis.io/providers/commsharbor/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (35)
 
 - [CommsHarbor Apis.json API](https://apis.io/apis/commsharbor/commsharbor-apis-json-api/) — The Apis.json API from CommsHarbor — 1 operation(s) for apis.json.
 - [CommsHarbor Auth API](https://apis.io/apis/commsharbor/commsharbor-auth-api/) — The Auth API from CommsHarbor — 3 operation(s) for auth.
@@ -92,6 +92,23 @@ Everything profiled for CommsHarbor is published on APIs.io rather than in this 
 - [CommsHarbor Platform API](https://apis.io/apis/commsharbor/commsharbor-platform-api/) — The Platform API from CommsHarbor — 7 operation(s) for platform.
 - [CommsHarbor Preferences API](https://apis.io/apis/commsharbor/commsharbor-preferences-api/) — The Preferences API from CommsHarbor — 2 operation(s) for preferences.
 - [CommsHarbor .well Known API](https://apis.io/apis/commsharbor/commsharbor-well-known-api/) — The .well Known API from CommsHarbor — 1 operation(s) for .well known.
+- [CommsHarbor Account API](https://apis.io/apis/commsharbor/commsharbor-account-api/) — The Account API from CommsHarbor — 8 operation(s) for account.
+- [CommsHarbor Agent.json API](https://apis.io/apis/commsharbor/commsharbor-agent-json-api/) — The Agent.json API from CommsHarbor — 1 operation(s) for agent.json.
+- [CommsHarbor Contact API](https://apis.io/apis/commsharbor/commsharbor-contact-api/) — The Contact API from CommsHarbor — 1 operation(s) for contact.
+- [CommsHarbor Email API](https://apis.io/apis/commsharbor/commsharbor-email-api/) — The Email API from CommsHarbor — 2 operation(s) for email.
+- [CommsHarbor Email Check API](https://apis.io/apis/commsharbor/commsharbor-email-check-api/) — The Email Check API from CommsHarbor — 2 operation(s) for email check.
+- [CommsHarbor Erro Cliente API](https://apis.io/apis/commsharbor/commsharbor-erro-cliente-api/) — The Erro Cliente API from CommsHarbor — 1 operation(s) for erro cliente.
+- [CommsHarbor Funil API](https://apis.io/apis/commsharbor/commsharbor-funil-api/) — The Funil API from CommsHarbor — 3 operation(s) for funil.
+- [CommsHarbor Guest API](https://apis.io/apis/commsharbor/commsharbor-guest-api/) — The Guest API from CommsHarbor — 1 operation(s) for guest.
+- [CommsHarbor Pagamento API](https://apis.io/apis/commsharbor/commsharbor-pagamento-api/) — The Pagamento API from CommsHarbor — 1 operation(s) for pagamento.
+- [CommsHarbor Partners API](https://apis.io/apis/commsharbor/commsharbor-partners-api/) — The Partners API from CommsHarbor — 1 operation(s) for partners.
+- [CommsHarbor Pricing API](https://apis.io/apis/commsharbor/commsharbor-pricing-api/) — The Pricing API from CommsHarbor — 1 operation(s) for pricing.
+- [CommsHarbor Realtime API](https://apis.io/apis/commsharbor/commsharbor-realtime-api/) — The Realtime API from CommsHarbor — 1 operation(s) for realtime.
+- [CommsHarbor Visitor API](https://apis.io/apis/commsharbor/commsharbor-visitor-api/) — The Visitor API from CommsHarbor — 1 operation(s) for visitor.
+- [CommsHarbor Vitrine API](https://apis.io/apis/commsharbor/commsharbor-vitrine-api/) — The Vitrine API from CommsHarbor — 4 operation(s) for vitrine.
+- [CommsHarbor Email Raio X API](https://apis.io/apis/commsharbor/commsharbor-email-raio-x-api/) — The Email Raio X API from CommsHarbor — 1 operation(s) for email raio x.
+- [CommsHarbor Visit API](https://apis.io/apis/commsharbor/commsharbor-visit-api/) — The Visit API from CommsHarbor — 1 operation(s) for visit.
+- [CommsHarbor X402 API](https://apis.io/apis/commsharbor/commsharbor-x402-api/) — The X402 API from CommsHarbor — 1 operation(s) for x402.
 
 ### Published properties
 
@@ -109,37 +126,93 @@ Model Context Protocol servers that expose the API to agents.
 
 - [mcp](https://apis.io/servers/commsharbor/mcp/)
 
-#### Overlays (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CommsHarbor Agentic Access](https://apis.io/agentic-access/commsharbor/commsharbor-agentic-access/)
+
+#### JSON Schema (24)
+
+The data models the API reads and writes.
+
+- [ApiIndex](https://apis.io/schemas/commsharbor/commsharbor-api-index/)
+- [ApiKey](https://apis.io/schemas/commsharbor/commsharbor-api-key/)
+- [BillingPublic](https://apis.io/schemas/commsharbor/commsharbor-billing-public/)
+- [Campaign](https://apis.io/schemas/commsharbor/commsharbor-campaign/)
+- [Deal](https://apis.io/schemas/commsharbor/commsharbor-deal/)
+- [Domain](https://apis.io/schemas/commsharbor/commsharbor-domain/)
+- [Health](https://apis.io/schemas/commsharbor/commsharbor-health/)
+- [Identity](https://apis.io/schemas/commsharbor/commsharbor-identity/)
+- [Lead](https://apis.io/schemas/commsharbor/commsharbor-lead/)
+- [Membership](https://apis.io/schemas/commsharbor/commsharbor-membership/)
+- [Metricas](https://apis.io/schemas/commsharbor/commsharbor-metricas/)
+- [Ok](https://apis.io/schemas/commsharbor/commsharbor-ok/)
+- [Organization](https://apis.io/schemas/commsharbor/commsharbor-organization/)
+- [PageLead](https://apis.io/schemas/commsharbor/commsharbor-page-lead/)
+- [PagePlatformActivity](https://apis.io/schemas/commsharbor/commsharbor-page-platform-activity/)
+- [PagePlatformTask](https://apis.io/schemas/commsharbor/commsharbor-page-platform-task/)
+- [PlatformActivity](https://apis.io/schemas/commsharbor/commsharbor-platform-activity/)
+- [PlatformTask](https://apis.io/schemas/commsharbor/commsharbor-platform-task/)
+- [PreferenceState](https://apis.io/schemas/commsharbor/commsharbor-preference-state/)
+- [Profile](https://apis.io/schemas/commsharbor/commsharbor-profile/)
+- [Send](https://apis.io/schemas/commsharbor/commsharbor-send/)
+- [Task](https://apis.io/schemas/commsharbor/commsharbor-task/)
+- [Template](https://apis.io/schemas/commsharbor/commsharbor-template/)
+- [User](https://apis.io/schemas/commsharbor/commsharbor-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Commsharbor Context](https://apis.io/jsonld/commsharbor/commsharbor-context/)
+
+#### Overlays (3)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Commsharbor Openapi Overlay](https://apis.io/overlays/commsharbor/commsharbor-openapi-overlay/)
+- [CommsHarbor Funil Api Certification Overlay](https://apis.io/overlays/commsharbor/commsharbor-funil-api-certification-overlay/)
+- [CommsHarbor Openapi Overlay](https://apis.io/overlays/commsharbor/commsharbor-openapi-overlay/)
+- [CommsHarbor Vitrine Api Certification Overlay](https://apis.io/overlays/commsharbor/commsharbor-vitrine-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CommsHarbor API Rules](https://apis.io/rules/commsharbor/commsharbor-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Commsharbor Authentication](https://apis.io/security/commsharbor/commsharbor-authentication/)
-- [Commsharbor Domain Security](https://apis.io/security/commsharbor/commsharbor-domain-security/)
-- [Commsharbor Vulnerability Disclosure](https://apis.io/security/commsharbor/commsharbor-vulnerability-disclosure/)
+- [CommsHarbor Authentication](https://apis.io/security/commsharbor/commsharbor-authentication/)
+- [CommsHarbor Domain Security](https://apis.io/security/commsharbor/commsharbor-domain-security/)
+- [CommsHarbor Vulnerability Disclosure](https://apis.io/security/commsharbor/commsharbor-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Commsharbor Plans Pricing](https://apis.io/plans/commsharbor/commsharbor-plans-pricing/)
+- [CommsHarbor Plans Pricing](https://apis.io/plans/commsharbor/commsharbor-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Commsharbor Rate Limits](https://apis.io/rate-limits/commsharbor/commsharbor-rate-limits/)
+- [CommsHarbor Rate Limits](https://apis.io/rate-limits/commsharbor/commsharbor-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [CommsHarbor Finops](https://apis.io/finops/commsharbor/commsharbor-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://commsharbor.com)
+- [API reference](https://commsharbor.com/changelog)
 - [Pricing](https://commsharbor.com/api/billing)
 - [Terms of service](https://commsharbor.com/terms)
 - [Privacy policy](https://commsharbor.com/privacy)
